@@ -1,0 +1,13 @@
+protocol,class,train_images,validation_images,test_images,tile_groups,groups_train_test,groups_train_validation,groups_validation_test,groups_any_crossing,groups_all_three,test_images_with_training_tile,test_images_with_training_tile_pct,test_images_with_train_or_validation_tile,test_images_with_train_or_validation_tile_pct,validation_images_with_training_tile,validation_images_with_training_tile_pct,all_images_in_crossing_tile_groups,cross_train_test_image_pairs,cross_train_validation_image_pairs,cross_validation_test_image_pairs
+primary_resized_hash,ALL,17510,3761,3729,1246,1169,1177,1113,1235,1112,3727,99.9464,3728,99.9732,3760,99.9734,24951,53765,54202,11552
+primary_resized_hash,colon_aca,3513,750,737,249,238,241,231,248,231,737,100.0,737,100.0,750,100.0,4989,10388,10620,2218
+primary_resized_hash,colon_n,3499,753,748,257,234,236,223,249,222,746,99.7326,747,99.8663,752,99.8672,4983,10809,11045,2326
+primary_resized_hash,lung_aca,3492,755,753,243,232,225,215,242,215,753,100.0,753,100.0,755,100.0,4987,11344,10799,2469
+primary_resized_hash,lung_n,3501,748,751,249,229,240,220,249,220,751,100.0,751,100.0,748,100.0,5000,10578,10903,2289
+primary_resized_hash,lung_scc,3505,755,740,248,236,235,224,247,224,740,100.0,740,100.0,755,100.0,4992,10646,10835,2250
+stricter_average_hash,ALL,17480,3745,3775,1246,1156,1159,1086,1229,1086,3772,99.9205,3772,99.9205,3744,99.9733,24883,53182,53095,11491
+stricter_average_hash,colon_aca,3509,746,745,249,238,233,223,248,223,745,100.0,745,100.0,746,100.0,4984,10478,10358,2289
+stricter_average_hash,colon_n,3496,747,757,257,229,232,215,246,215,754,99.6037,754,99.6037,746,99.8661,4960,10619,10813,2290
+stricter_average_hash,lung_aca,3500,753,747,243,225,230,213,242,213,747,100.0,747,100.0,753,100.0,4988,10936,10909,2305
+stricter_average_hash,lung_n,3480,755,765,249,231,233,219,245,219,765,100.0,765,100.0,755,100.0,4951,10450,10429,2345
+stricter_average_hash,lung_scc,3495,744,761,248,233,231,216,248,216,761,100.0,761,100.0,744,100.0,5000,10699,10586,2262

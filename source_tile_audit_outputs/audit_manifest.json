@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-14T23:03:36.887687+00:00",
+  "annotation_source": "https://raw.githubusercontent.com/GeorgeBatch/LC25000-clean/main/kaggle/lc25000_image_groups.csv",
+  "annotation_sha256": "2ff9e992f759f265dfc9aa2363de0dfcc8e6559884d8bb02a4c925214fdf7e23",
+  "mapping_mode": "verified against actual dataset filenames",
+  "source_npz_files": {
+    "primary_resized_hash": {
+      "path": "saved_splits/LC25000_leakage_safe_split.npz",
+      "sha256": "6dba2e4232e9af676cffaac2165bb3f1490a1762082a3f998432b364d8ec0577"
+    },
+    "stricter_average_hash": {
+      "path": "saved_splits/near_duplicate_safe/LC25000_near_duplicate_safe_split.npz",
+      "sha256": "a047ee24a83d3189d8fc16a64948ccd3f6142ff4ae0c19027f4acb60d2d33eb9"
+    }
+  }
+}
