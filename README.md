@@ -1,5 +1,26 @@
 # Leakage-Safe Histopathology Classification on LC25000
 
+## Important evaluation update — December 2026
+
+A source-tile audit using LC25000-clean annotations identified substantial
+original-tile overlap in the previously reported hash-grouped evaluations:
+
+- Primary resized-hash split: 3,727/3,729 test images (99.95%) shared
+  an annotated source tile with training images.
+- Stricter average-hash split: 3,772/3,775 test images (99.92%) shared
+  an annotated source tile with training images.
+
+The previously reported near-perfect internal accuracies therefore do not
+represent source-tile-independent performance.
+
+A new source-tile-disjoint split has been generated and validated:
+17,386 training, 3,803 validation and 3,811 test images, with zero
+annotated source-tile group overlap. Models have not yet been retrained
+and evaluated on this new split.
+
+See docs/tile_disjoint_methodology.md and source_tile_audit_outputs/.
+
+
 [![Code Quality and Tests](https://github.com/abhishek04gautam-cpu/lc25000-leakage-safe-histopathology/actions/workflows/ci.yml/badge.svg)](https://github.com/abhishek04gautam-cpu/lc25000-leakage-safe-histopathology/actions/workflows/ci.yml)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-ee4c2c.svg)](https://pytorch.org/)
