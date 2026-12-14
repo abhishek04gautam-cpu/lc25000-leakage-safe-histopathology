@@ -1,0 +1,6 @@
+{
+  "train_validation": 0,
+  "train_test": 0,
+  "validation_test": 0,
+  "groups_in_multiple_partitions": 0
+}

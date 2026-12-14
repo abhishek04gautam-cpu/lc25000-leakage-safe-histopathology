@@ -1,0 +1,16 @@
+partition,label,images,tile_groups
+test,colon_aca,791,38
+test,colon_n,727,38
+test,lung_aca,758,37
+test,lung_n,726,37
+test,lung_scc,809,37
+train,colon_aca,3471,174
+train,colon_n,3486,180
+train,lung_aca,3479,170
+train,lung_n,3526,174
+train,lung_scc,3424,174
+validation,colon_aca,738,37
+validation,colon_n,787,39
+validation,lung_aca,763,36
+validation,lung_n,748,38
+validation,lung_scc,767,37

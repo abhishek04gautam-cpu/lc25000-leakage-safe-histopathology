@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-12-14T23:14:17+00:00",
+  "seed": 42,
+  "protocol": "LC25000-clean annotation group-disjoint, group-level class stratification",
+  "group_level_split": "70% train, 15% validation, 15% test approximately; actual image counts may vary",
+  "index_mapping": "verified against original image filenames and project class order",
+  "images": 25000,
+  "annotated_tile_groups": 1246,
+  "partition_images": {
+    "train": 17386,
+    "validation": 3803,
+    "test": 3811
+  },
+  "source_annotation_sha256": "2ff9e992f759f265dfc9aa2363de0dfcc8e6559884d8bb02a4c925214fdf7e23",
+  "source_annotation_file": "source_tile_audit_outputs/lc25000_image_groups.csv",
+  "output_npz_sha256": "8ad9efbf9f778d5aea67bc0cf920b56052f1dd1b6ab7bc4074e44d0ead65f510",
+  "overlap_checks": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0,
+    "groups_in_multiple_partitions": 0
+  },
+  "limitations": [
+    "Group IDs are annotations, not guaranteed patient/slide IDs",
+    "Previous pretrained checkpoints must not be tested on the new split"
+  ]
+}
