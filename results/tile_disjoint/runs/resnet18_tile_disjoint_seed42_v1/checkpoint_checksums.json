@@ -1,0 +1,12 @@
+[
+  {
+    "path": "best_model_state_dict.pth",
+    "bytes": 45313359,
+    "sha256": "f1a8a7a54efcd5d330e919c7d6a5ef12cf8c82dae83b6d32a122090efcde5e76"
+  },
+  {
+    "path": "last_epoch_checkpoint.pt",
+    "bytes": 135859283,
+    "sha256": "7152d915ccb56f5427c3c53eb126f8e671db1a80c3da76eac7ebcdb55493a8af"
+  }
+]

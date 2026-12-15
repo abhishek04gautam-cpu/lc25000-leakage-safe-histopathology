@@ -15,8 +15,15 @@ represent source-tile-independent performance.
 
 A new source-tile-disjoint split has been generated and validated:
 17,386 training, 3,803 validation and 3,811 test images, with zero
-annotated source-tile group overlap. Models have not yet been retrained
-and evaluated on this new split.
+annotated source-tile group overlap. A ResNet18 experiment has now completed using the annotated
+source-tile-disjoint split (seed 42). On 3,811 held-out test images,
+accuracy was 99.2128% (30 errors), macro-F1 was 99.2340%, and
+macro one-vs-rest ROC-AUC was 0.999952. The best validation
+macro-F1 was 98.0807% at epoch 22; training stopped at epoch 30.
+
+These are internal LC25000 source-tile-disjoint results, not
+patient-, slide-, or institution-independent validation.
+Other model comparisons remain pending.
 
 See docs/tile_disjoint_methodology.md and source_tile_audit_outputs/.
 

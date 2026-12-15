@@ -1,0 +1,73 @@
+PREFLIGHT PASS:
+{
+  "dataset_root": "/Users/anilkumar/Datasets/kaggle/lc25000/lung_colon_image_set",
+  "split_path": "/Users/anilkumar/gitrepos/lc25000-leakage-safe-histopathology/saved_splits/tile_disjoint/LC25000_tile_disjoint_split.npz",
+  "split_sha256": "8ad9efbf9f778d5aea67bc0cf920b56052f1dd1b6ab7bc4074e44d0ead65f510",
+  "assignments_path": "/Users/anilkumar/gitrepos/lc25000-leakage-safe-histopathology/results/tile_disjoint/tile_split_assignments.csv",
+  "assignments_sha256": "9b77ea0c7cdb6b1a63f2441291bbd5508b73979acddc60fabcf52d1fcba2548a",
+  "split_sizes": {
+    "train_idx": 17386,
+    "val_idx": 3803,
+    "test_idx": 3811
+  },
+  "tile_groups": 1246,
+  "tile_groups_crossing_partitions": 0,
+  "filenames_verified": 25000,
+  "class_order": [
+    "colon_aca",
+    "colon_n",
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ]
+}
+MPS: True; selected device: mps; batch size: 24
+Epoch 1/50 [head] train loss 0.2956 val loss 0.1352 val macro-F1 0.9459 (best 0.9459 at epoch 1)
+Epoch 2/50 [head] train loss 0.1851 val loss 0.1048 val macro-F1 0.9572 (best 0.9572 at epoch 2)
+Epoch 3/50 [head] train loss 0.1630 val loss 0.1276 val macro-F1 0.9495 (best 0.9572 at epoch 2)
+Epoch 4/50 [head] train loss 0.1539 val loss 0.1196 val macro-F1 0.9564 (best 0.9572 at epoch 2)
+Epoch 5/50 [head] train loss 0.1383 val loss 0.1227 val macro-F1 0.9603 (best 0.9603 at epoch 5)
+Epoch 6/50 [head] train loss 0.1388 val loss 0.1457 val macro-F1 0.9502 (best 0.9603 at epoch 5)
+Epoch 7/50 [final_block] train loss 0.0996 val loss 0.1533 val macro-F1 0.9624 (best 0.9624 at epoch 7)
+Epoch 8/50 [final_block] train loss 0.0466 val loss 0.1270 val macro-F1 0.9696 (best 0.9696 at epoch 8)
+Epoch 9/50 [final_block] train loss 0.0260 val loss 0.1231 val macro-F1 0.9759 (best 0.9759 at epoch 9)
+Epoch 10/50 [final_block] train loss 0.0123 val loss 0.2180 val macro-F1 0.9653 (best 0.9759 at epoch 9)
+Epoch 11/50 [final_block] train loss 0.0180 val loss 0.1542 val macro-F1 0.9743 (best 0.9759 at epoch 9)
+Epoch 12/50 [final_block] train loss 0.0056 val loss 0.2076 val macro-F1 0.9674 (best 0.9759 at epoch 9)
+Epoch 13/50 [final_block] train loss 0.0039 val loss 0.1867 val macro-F1 0.9753 (best 0.9759 at epoch 9)
+Epoch 14/50 [final_block] train loss 0.0051 val loss 0.1505 val macro-F1 0.9727 (best 0.9759 at epoch 9)
+Epoch 15/50 [final_block] train loss 0.0042 val loss 0.2260 val macro-F1 0.9755 (best 0.9759 at epoch 9)
+Epoch 16/50 [final_block] train loss 0.0033 val loss 0.1570 val macro-F1 0.9798 (best 0.9798 at epoch 16)
+Epoch 17/50 [final_block] train loss 0.0015 val loss 0.1840 val macro-F1 0.9794 (best 0.9798 at epoch 16)
+Epoch 18/50 [final_block] train loss 0.0015 val loss 0.2176 val macro-F1 0.9760 (best 0.9798 at epoch 16)
+Epoch 19/50 [final_block] train loss 0.0013 val loss 0.1893 val macro-F1 0.9789 (best 0.9798 at epoch 16)
+Epoch 20/50 [final_block] train loss 0.0011 val loss 0.1998 val macro-F1 0.9773 (best 0.9798 at epoch 16)
+Epoch 21/50 [final_block] train loss 0.0007 val loss 0.1974 val macro-F1 0.9774 (best 0.9798 at epoch 16)
+Epoch 22/50 [final_block] train loss 0.0013 val loss 0.1679 val macro-F1 0.9808 (best 0.9808 at epoch 22)
+Epoch 23/50 [final_block] train loss 0.0011 val loss 0.1926 val macro-F1 0.9787 (best 0.9808 at epoch 22)
+Epoch 24/50 [final_block] train loss 0.0006 val loss 0.1933 val macro-F1 0.9792 (best 0.9808 at epoch 22)
+Epoch 25/50 [final_block] train loss 0.0005 val loss 0.1933 val macro-F1 0.9787 (best 0.9808 at epoch 22)
+Epoch 26/50 [final_block] train loss 0.0010 val loss 0.2125 val macro-F1 0.9779 (best 0.9808 at epoch 22)
+Epoch 27/50 [final_block] train loss 0.0007 val loss 0.1961 val macro-F1 0.9795 (best 0.9808 at epoch 22)
+Epoch 28/50 [final_block] train loss 0.0005 val loss 0.1898 val macro-F1 0.9795 (best 0.9808 at epoch 22)
+Epoch 29/50 [final_block] train loss 0.0015 val loss 0.1996 val macro-F1 0.9800 (best 0.9808 at epoch 22)
+Epoch 30/50 [final_block] train loss 0.0004 val loss 0.1770 val macro-F1 0.9800 (best 0.9808 at epoch 22)
+Validation macro-F1 early stopping reached
+{
+  "accuracy": 0.9921280503804776,
+  "macro_f1": 0.992340105195237,
+  "weighted_f1": 0.9921301347188575,
+  "weighted_precision": 0.992354279766399,
+  "weighted_recall": 0.9921280503804776,
+  "balanced_accuracy": 0.9925501694329297,
+  "test_samples": 3811,
+  "macro_ovr_roc_auc": 0.9999516316263397,
+  "protocol": "LC25000-clean annotated source-tile disjoint",
+  "best_val_macro_f1": 0.9808067726574115,
+  "selected_epoch": 22,
+  "epochs_run": 30,
+  "run_id": "resnet18_tile_disjoint_seed42_v1",
+  "split_sha256": "8ad9efbf9f778d5aea67bc0cf920b56052f1dd1b6ab7bc4074e44d0ead65f510",
+  "completed_utc": "2026-12-15T01:39:15+00:00"
+}
+All experiment outputs saved to /Users/anilkumar/gitrepos/lc25000-leakage-safe-histopathology/results/tile_disjoint/runs/resnet18_tile_disjoint_seed42_v1

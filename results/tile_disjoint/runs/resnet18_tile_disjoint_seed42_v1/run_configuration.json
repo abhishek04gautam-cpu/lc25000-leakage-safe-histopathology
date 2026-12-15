@@ -1,0 +1,55 @@
+{
+  "dataset_root": "/Users/anilkumar/Datasets/kaggle/lc25000/lung_colon_image_set",
+  "split_path": "/Users/anilkumar/gitrepos/lc25000-leakage-safe-histopathology/saved_splits/tile_disjoint/LC25000_tile_disjoint_split.npz",
+  "split_sha256": "8ad9efbf9f778d5aea67bc0cf920b56052f1dd1b6ab7bc4074e44d0ead65f510",
+  "assignments_path": "/Users/anilkumar/gitrepos/lc25000-leakage-safe-histopathology/results/tile_disjoint/tile_split_assignments.csv",
+  "assignments_sha256": "9b77ea0c7cdb6b1a63f2441291bbd5508b73979acddc60fabcf52d1fcba2548a",
+  "split_sizes": {
+    "train_idx": 17386,
+    "val_idx": 3803,
+    "test_idx": 3811
+  },
+  "tile_groups": 1246,
+  "tile_groups_crossing_partitions": 0,
+  "filenames_verified": 25000,
+  "class_order": [
+    "colon_aca",
+    "colon_n",
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ],
+  "run_id": "resnet18_tile_disjoint_seed42_v1",
+  "created_utc": "2026-12-14T23:32:36+00:00",
+  "source_revision": "18b7d0e18f1682426eec0b19c95baef72fc22a3e",
+  "model": "TransferCNN(5, staged_finetune)",
+  "model_name": "TransferCNN_ResNet18_SourceTileDisjoint",
+  "batch_size": 24,
+  "max_epochs": 50,
+  "seed": 42,
+  "device": "mps",
+  "optimizer": "Existing train.py make_optimizer and staged unfreeze policy",
+  "augmentation": "Existing train.py standard train-only augmentation",
+  "early_stopping_patience": 8,
+  "selection_metric": "validation macro-F1",
+  "class_weights": [
+    0.20033954083919525,
+    0.19947750866413116,
+    0.19987887144088745,
+    0.19721457362174988,
+    0.20308953523635864
+  ],
+  "image_size": 224,
+  "imagenet_normalize_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_normalize_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "torch_version": "2.11.0",
+  "python_version": "3.12.13"
+}

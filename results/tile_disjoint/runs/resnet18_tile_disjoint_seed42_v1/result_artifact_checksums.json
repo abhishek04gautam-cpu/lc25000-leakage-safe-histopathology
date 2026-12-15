@@ -1,0 +1,8 @@
+{
+  "best_model_state_dict.pth": "f1a8a7a54efcd5d330e919c7d6a5ef12cf8c82dae83b6d32a122090efcde5e76",
+  "epoch_history.csv": "489ad5bc03492a030c7b8359172815c7241246d4b560f400854f25a350d4d0d8",
+  "test_predictions.csv": "2bc4d92365cd550a15f73bc695ae1135e79e936e4c549263735e3dfe0ec1d9e2",
+  "classification_report.csv": "9402da6883c744e4cace317e1bd128542132f4b3bdf38bc66f313f42e7f44fb1",
+  "confusion_matrix.csv": "ffd74b73dcf8bb916aea7747c216fd828ad67f7267646ccca20b65431f63468f",
+  "final_metrics.json": "73edb5d3f6cad288abbeda8132e2e31d95f852feae3cca7285782ada0c30e4e6"
+}

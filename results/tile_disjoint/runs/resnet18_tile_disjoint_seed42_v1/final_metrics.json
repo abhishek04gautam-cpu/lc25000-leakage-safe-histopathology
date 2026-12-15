@@ -1,0 +1,17 @@
+{
+  "accuracy": 0.9921280503804776,
+  "macro_f1": 0.992340105195237,
+  "weighted_f1": 0.9921301347188575,
+  "weighted_precision": 0.992354279766399,
+  "weighted_recall": 0.9921280503804776,
+  "balanced_accuracy": 0.9925501694329297,
+  "test_samples": 3811,
+  "macro_ovr_roc_auc": 0.9999516316263397,
+  "protocol": "LC25000-clean annotated source-tile disjoint",
+  "best_val_macro_f1": 0.9808067726574115,
+  "selected_epoch": 22,
+  "epochs_run": 30,
+  "run_id": "resnet18_tile_disjoint_seed42_v1",
+  "split_sha256": "8ad9efbf9f778d5aea67bc0cf920b56052f1dd1b6ab7bc4074e44d0ead65f510",
+  "completed_utc": "2026-12-15T01:39:15+00:00"
+}

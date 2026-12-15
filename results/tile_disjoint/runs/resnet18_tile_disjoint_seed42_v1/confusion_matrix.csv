@@ -1,0 +1,6 @@
+true_class,pred_colon_aca,pred_colon_n,pred_lung_aca,pred_lung_n,pred_lung_scc
+colon_aca,791,0,0,0,0
+colon_n,0,727,0,0,0
+lung_aca,0,0,756,0,2
+lung_n,0,0,0,726,0
+lung_scc,0,0,28,0,781
